@@ -36,4 +36,4 @@ Controls:
 
 ## License
 
-MIT
+[MIT](/LICENSE)
