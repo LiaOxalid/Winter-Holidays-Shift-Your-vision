@@ -1,0 +1,615 @@
+[gd_scene format=3 uid="uid://cy0epy8kcyqx8"]
+
+[ext_resource type="Script" uid="uid://drfyd4v4xjckx" path="res://Scripts/game.gd" id="1_m2rse"]
+[ext_resource type="AudioStream" uid="uid://c3of7w4v76gaa" path="res://Audio/Background/T.mp3" id="2_lsvv6"]
+[ext_resource type="PackedScene" uid="uid://caf3whbbmwfyi" path="res://3D_Objects/Room/room.glb" id="2_rl1jb"]
+[ext_resource type="AudioStream" uid="uid://dl0es5ioam6jw" path="res://Audio/sound_effect/winrar.mp3" id="4_nivdu"]
+[ext_resource type="AudioStream" uid="uid://cwfiklk1wrnlh" path="res://Audio/sound_effect/miss.mp3" id="5_4wftv"]
+[ext_resource type="Script" uid="uid://bc25dkuwejna3" path="res://Scripts/level.gd" id="7_24o0o"]
+[ext_resource type="PackedScene" uid="uid://2nhqi8rdfil3" path="res://3D_Objects/shift/Untitled.glb" id="8_kpsu7"]
+[ext_resource type="Texture2D" uid="uid://df1855msgvs5v" path="res://Projector_RGB/shift/red.png" id="8_po56r"]
+[ext_resource type="Texture2D" uid="uid://co07qaeixkgbr" path="res://Projector_RGB/Piano/red.png" id="9_0hp1g"]
+[ext_resource type="Texture2D" uid="uid://deomn42sd4n3d" path="res://Projector_RGB/shift/green.png" id="9_tnq4a"]
+[ext_resource type="Texture2D" uid="uid://kixqrb61l1rl" path="res://Projector_RGB/Tree/red.png" id="9_tw2p7"]
+[ext_resource type="Texture2D" uid="uid://bjhqigb86dqhk" path="res://Projector_RGB/Tree/green.png" id="10_edoog"]
+[ext_resource type="Texture2D" uid="uid://bm6wswir3p8xc" path="res://Projector_RGB/Piano/green.png" id="10_kpsu7"]
+[ext_resource type="Texture2D" uid="uid://bjou155h8rva" path="res://Projector_RGB/shift/blue.png" id="10_navl6"]
+[ext_resource type="AudioStream" uid="uid://cen7g5wdadx3i" path="res://Audio/Background/S.mp3" id="11_24o0o"]
+[ext_resource type="Texture2D" uid="uid://c7vcm6u8cso3l" path="res://Projector_RGB/Tree/blue.png" id="11_f528r"]
+[ext_resource type="Texture2D" uid="uid://hv5x248iw5j2" path="res://Projector_RGB/Piano/blue.png" id="11_vaous"]
+[ext_resource type="PackedScene" uid="uid://brvtrtq50c7yx" path="res://3D_Objects/XMAsTree/Xmas_tree.glb" id="12_24o0o"]
+[ext_resource type="Script" uid="uid://dr566oodo6dxp" path="res://Scripts/shine.gd" id="12_rl1jb"]
+[ext_resource type="PackedScene" uid="uid://bylsagr1mamj0" path="res://3D_Objects/Gift/gift.glb" id="13_tw2p7"]
+[ext_resource type="Texture2D" uid="uid://dowqgs6t3wur4" path="res://Projector_RGB/FirePlace/red.png" id="16_e0x74"]
+[ext_resource type="Texture2D" uid="uid://da4toiyvij6pb" path="res://Misc/snowflake.png" id="16_po56r"]
+[ext_resource type="Texture2D" uid="uid://cojn075r1enw" path="res://Misc/window.png" id="16_rl1jb"]
+[ext_resource type="Texture2D" uid="uid://wmioewv7howg" path="res://Projector_RGB/FirePlace/green.png" id="17_8ljg1"]
+[ext_resource type="Script" uid="uid://db6mmj38mk3t" path="res://Scripts/window_light.gd" id="17_58eop"]
+[ext_resource type="PackedScene" uid="uid://b2v83rjhgn5rc" path="res://3D_Objects/Fireplace/FirePlace.glb" id="17_lsvv6"]
+[ext_resource type="Texture2D" uid="uid://gdriklfuqu01" path="res://Projector_RGB/FirePlace/blue.png" id="18_j3itv"]
+[ext_resource type="AudioStream" uid="uid://bs5fj1qahxgya" path="res://Audio/Background/F.mp3" id="18_lsvv6"]
+[ext_resource type="PackedScene" uid="uid://c2mvfmvisw4g6" path="res://3D_Objects/Sock/sock.glb" id="19_edoog"]
+[ext_resource type="PackedScene" uid="uid://dvikwgtefdssi" path="res://3D_Objects/Window/Window.glb" id="20_lsvv6"]
+[ext_resource type="Texture2D" uid="uid://lbg1ytffhmuc" path="res://Projector_RGB/WindowL/red.png" id="22_28k2w"]
+[ext_resource type="PackedScene" uid="uid://cl51caogou0hi" path="res://3D_Objects/Piano/piano.glb" id="23_24o0o"]
+[ext_resource type="Texture2D" uid="uid://dphbp71u24kcl" path="res://Projector_RGB/WindowL/green.png" id="23_d4vpw"]
+[ext_resource type="Texture2D" uid="uid://d3pm5voodj1sc" path="res://Projector_RGB/WindowL/blue.png" id="24_anhy5"]
+[ext_resource type="Texture2D" uid="uid://bdu48a6dqhhnf" path="res://Misc/cover.jpg" id="24_odfm3"]
+[ext_resource type="Texture2D" uid="uid://cm6wk2bhss314" path="res://Misc/cover_normal.png" id="25_yvbty"]
+[ext_resource type="PackedScene" uid="uid://dq07rvfix4dto" path="res://3D_Objects/Window/fabric.glb" id="26_0hp1g"]
+[ext_resource type="PackedScene" uid="uid://csw28ow2k01vi" path="res://3D_Objects/Lamp/lamp.glb" id="27_f528r"]
+[ext_resource type="PackedScene" uid="uid://5yq5utqyurch" path="res://3D_Objects/sofa/sofa.glb" id="28_e0x74"]
+[ext_resource type="Texture2D" uid="uid://cj4s84y75346b" path="res://Projector_RGB/WindowR/red.png" id="28_jh8ph"]
+[ext_resource type="AudioStream" uid="uid://mb4wgdoa5nha" path="res://Audio/Background/H.mp3" id="28_navl6"]
+[ext_resource type="Texture2D" uid="uid://dyef1w8id03im" path="res://Projector_RGB/WindowR/green.png" id="29_i8p8r"]
+[ext_resource type="Texture2D" uid="uid://ciaor8yvcb8wl" path="res://Projector_RGB/Sofa/red.png" id="30_1ty6y"]
+[ext_resource type="Texture2D" uid="uid://bd2fhmsh1av1e" path="res://Projector_RGB/WindowR/blue.png" id="30_ltyky"]
+[ext_resource type="PackedScene" uid="uid://bkkrbhsbw0gci" path="res://3D_Objects/Girland/girland.glb" id="31_8ljg1"]
+[ext_resource type="Texture2D" uid="uid://bvh4iqe34cmxf" path="res://Projector_RGB/Sofa/green.png" id="31_twgqo"]
+[ext_resource type="Texture2D" uid="uid://8mlecs0stkjs" path="res://Projector_RGB/Sofa/blue.png" id="32_3rbk4"]
+[ext_resource type="PackedScene" uid="uid://dl7n7a4nmckjt" path="res://Scenes/hud.tscn" id="32_edoog"]
+[ext_resource type="Texture2D" uid="uid://0304a15u5wnl" path="res://Projector_RGB/lamp/red.png" id="34_xquve"]
+[ext_resource type="Texture2D" uid="uid://pxef77vaehhj" path="res://Projector_RGB/lamp/green.png" id="35_pam7q"]
+[ext_resource type="Texture2D" uid="uid://ofnppvn47qib" path="res://Projector_RGB/lamp/blue.png" id="36_4dhj3"]
+[ext_resource type="AudioStream" uid="uid://b5qlw68hw5ilh" path="res://Audio/Background/I.mp3" id="39_xquve"]
+[ext_resource type="Texture2D" uid="uid://wk734quo3jev" path="res://Projector_RGB/cover/red.png" id="42_idlc8"]
+[ext_resource type="Texture2D" uid="uid://birah1e1vd8p6" path="res://Projector_RGB/cover/green.png" id="43_tee0j"]
+[ext_resource type="Texture2D" uid="uid://ctu7ty8sc1aw0" path="res://Projector_RGB/cover/blue.png" id="44_rpwmr"]
+
+[sub_resource type="Environment" id="Environment_b7n0c"]
+background_mode = 1
+tonemap_mode = 2
+volumetric_fog_gi_inject = 1.41
+volumetric_fog_anisotropy = 0.9
+volumetric_fog_length = 8.76
+volumetric_fog_sky_affect = 0.035
+
+[sub_resource type="BoxMesh" id="BoxMesh_b7n0c"]
+size = Vector3(0.7828369, 1.5793457, 1.5317383)
+
+[sub_resource type="BoxMesh" id="BoxMesh_h3iry"]
+size = Vector3(0.28915405, 0.28759766, 1.5727539)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u2xqb"]
+transparency = 1
+albedo_texture = ExtResource("16_po56r")
+albedo_texture_force_srgb = true
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_3jypw"]
+material = SubResource("StandardMaterial3D_u2xqb")
+size = Vector2(0.695, 0.76)
+
+[sub_resource type="BoxMesh" id="BoxMesh_imku0"]
+size = Vector3(0.99780273, 1.3802338, 1.7188311)
+
+[sub_resource type="BoxMesh" id="BoxMesh_metjs"]
+size = Vector3(0.16894531, 2.138794, 1.6027222)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gl1qv"]
+emission_enabled = true
+emission = Color(0.75237334, 0.67190385, 0.5410252, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_b7n0c"]
+material = SubResource("StandardMaterial3D_gl1qv")
+size = Vector2(1.01, 1.32)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_b7n0c"]
+top_radius = 0.135
+bottom_radius = 0.305
+height = 0.7351074
+
+[sub_resource type="BoxMesh" id="BoxMesh_ern7m"]
+size = Vector3(0.90722656, 1.171936, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3jypw"]
+size = Vector3(7.404419, 0.28198242, 12.354492)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ern7m"]
+albedo_texture = ExtResource("24_odfm3")
+normal_enabled = true
+normal_scale = 1.69
+normal_texture = ExtResource("25_yvbty")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_h3iry"]
+material = SubResource("StandardMaterial3D_ern7m")
+size = Vector2(7.42, 12.39)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_3ckb6"]
+top_radius = 0.0
+bottom_radius = 0.747
+height = 2.725
+
+[node name="Main" type="Node3D" unique_id=872824442 node_paths=PackedStringArray("lamps", "levels_root")]
+script = ExtResource("1_m2rse")
+lamps = [NodePath("Lamps/LampR"), NodePath("Lamps/LampG"), NodePath("Lamps/LampB")]
+levels_root = NodePath("Levels")
+finale_music = ExtResource("2_lsvv6")
+hold_time = 1.0
+scatter_min = 5.0
+scatter_max = 12.0
+turn_speed = 18.0
+
+[node name="Hud" parent="." unique_id=937200944 instance=ExtResource("32_edoog")]
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=724035435]
+bus = &"Music"
+
+[node name="room" parent="." unique_id=2000084839 instance=ExtResource("2_rl1jb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.126, -1.225, 2.51)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=790846177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 5)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1820955310]
+environment = SubResource("Environment_b7n0c")
+
+[node name="SoundGood" type="AudioStreamPlayer" parent="." unique_id=1432836034]
+stream = ExtResource("4_nivdu")
+volume_db = -5.474
+bus = &"SFX"
+
+[node name="SoundBad" type="AudioStreamPlayer" parent="." unique_id=600029302]
+stream = ExtResource("5_4wftv")
+volume_db = -9.122
+bus = &"SFX"
+
+[node name="Lamps" type="Node3D" parent="." unique_id=368473560]
+
+[node name="LampG" type="SpotLight3D" parent="Lamps" unique_id=164756368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 5)
+light_color = Color(8.1822276e-07, 0.507141, 0.2203306, 1)
+light_volumetric_fog_energy = 4.485
+shadow_enabled = true
+spot_range = 4096.0
+spot_attenuation = -0.79
+spot_angle = 24.4
+
+[node name="LampB" type="SpotLight3D" parent="Lamps" unique_id=1196212705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 5)
+light_color = Color(0.22234532, 0.34016502, 1, 1)
+light_energy = 6.961
+shadow_enabled = true
+spot_range = 105.271
+spot_attenuation = 0.55
+spot_angle = 10.2
+
+[node name="LampR" type="SpotLight3D" parent="Lamps" unique_id=1978792644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 5)
+light_color = Color(0.74577355, 0, 0.26542488, 1)
+shadow_enabled = true
+shadow_transmittance_bias = 0.684
+spot_range = 134.774
+spot_attenuation = -0.38
+spot_angle = 14.9
+
+[node name="Levels" type="Node3D" parent="." unique_id=607925479]
+
+[node name="Level0" type="Node3D" parent="Levels" unique_id=118828350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2966712, 0, 0)
+script = ExtResource("7_24o0o")
+texture_r = ExtResource("8_po56r")
+texture_g = ExtResource("9_tnq4a")
+texture_b = ExtResource("10_navl6")
+target_rot = Vector3(10.4, 6.8, 0)
+spot_angle = 20.0
+auto_solve = true
+
+[node name="Gray" type="Node3D" parent="Levels/Level0" unique_id=2033418453]
+
+[node name="Real" type="Node3D" parent="Levels/Level0" unique_id=1005210285]
+
+[node name="girland2" parent="Levels/Level0/Real" unique_id=1236136428 instance=ExtResource("31_8ljg1")]
+transform = Transform3D(0.41919506, 0, 0, 0, -0.3764487, -0.014552508, 0, 0.011515463, -0.47573176, 1.518, 1.63, 0.14)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Levels/Level0/Real/girland2" unique_id=1533778744]
+transform = Transform3D(2.3855243, 0, 0, 0, 2.6551626, -3.7252903e-08, 0, 2.2351742e-08, 2.101042, 0.17504787, 0.7084501, 0.017148584)
+light_color = Color(0.84406775, 0.26176795, 0.49539393, 1)
+light_energy = 0.325
+omni_attenuation = 0.751
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="Levels/Level0/Real/girland2" unique_id=257965104]
+transform = Transform3D(2.3855243, 0, 0, 0, 2.6551626, -4.4703484e-08, 0, 2.9802322e-08, 2.101042, -1.1458321, 0.7084501, 0.017148584)
+light_color = Color(0.03100968, 0.7793231, 0.7070831, 1)
+light_energy = 0.395
+omni_attenuation = 0.355
+
+[node name="girland3" parent="Levels/Level0/Real" unique_id=1191368161 instance=ExtResource("31_8ljg1")]
+transform = Transform3D(-0.026228191, -0.011492901, 0.47479963, 0, -0.3764487, -0.014552508, 0.4183737, -0.00072049996, 0.029765574, 3.636, 1.58, 1.745)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Levels/Level0/Real/girland3" unique_id=1443186102]
+transform = Transform3D(2.3855243, 0, 0, 0, 2.6551626, -3.7252903e-08, 0, 2.2351742e-08, 2.101042, 0.17504787, 0.7084501, 0.017148584)
+light_color = Color(0.84406775, 0.26176795, 0.49539393, 1)
+light_energy = 0.325
+omni_attenuation = 0.751
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="Levels/Level0/Real/girland3" unique_id=211519965]
+transform = Transform3D(2.3855243, 0, 0, 0, 2.6551626, -4.4703484e-08, 0, 2.9802322e-08, 2.101042, -1.1458321, 0.7084501, 0.017148584)
+light_color = Color(0.03100968, 0.7793231, 0.7070831, 1)
+light_energy = 0.395
+omni_attenuation = 0.355
+
+[node name="girland4" parent="Levels/Level0/Real" unique_id=1900240925 instance=ExtResource("31_8ljg1")]
+transform = Transform3D(-0.4191271, 0.002065788, 0.008162114, 0.0035945158, 0.37006223, 0.08836882, -0.006636591, 0.069970705, -0.4676075, -2.395, 0.955, 0.14)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Levels/Level0/Real/girland4" unique_id=1991144873]
+transform = Transform3D(2.3855243, 0, 0, 0, 2.6551626, -3.7252903e-08, 0, 2.2351742e-08, 2.101042, 0.17504787, 0.7084501, 0.017148584)
+light_color = Color(0.84406775, 0.26176795, 0.49539393, 1)
+light_energy = 0.325
+omni_attenuation = 0.751
+
+[node name="OmniLight3D5" type="OmniLight3D" parent="Levels/Level0/Real/girland4" unique_id=1012139967]
+transform = Transform3D(2.3855243, 0, 0, 0, 2.6551626, -7.4505806e-08, 0, 5.2154064e-08, 2.101042, 2.927846, 1.2519052, 0.030303359)
+light_energy = 0.395
+omni_attenuation = 0.553
+
+[node name="girland5" parent="Levels/Level0/Real" unique_id=1922380318 instance=ExtResource("31_8ljg1")]
+transform = Transform3D(-0.026228191, -0.011492901, 0.47479963, 0, -0.3764487, -0.014552508, 0.4183737, -0.00072049996, 0.029765574, -3.822, 1.645, 2.12)
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="Levels/Level0/Real/girland5" unique_id=67966587]
+transform = Transform3D(2.3855243, 0, 0, 0, 2.6551626, -4.4703484e-08, 0, 2.9802322e-08, 2.101042, -1.1458321, 0.7084501, 0.017148584)
+light_color = Color(0.03100968, 0.7793231, 0.7070831, 1)
+light_energy = 0.395
+omni_attenuation = 0.355
+
+[node name="OmniLight3D6" type="OmniLight3D" parent="Levels/Level0/Real/girland5" unique_id=176539822]
+transform = Transform3D(2.3855243, 0, 0, 0, 2.6551626, -7.4505806e-08, 0, 5.2154064e-08, 2.101042, -3.754449, 1.0730765, 0.025974661)
+light_color = Color(0, 0.6607593, 0.97922903, 1)
+light_energy = 0.395
+omni_attenuation = 0.355
+
+[node name="shift" parent="Levels/Level0/Real" unique_id=878319063 instance=ExtResource("8_kpsu7")]
+transform = Transform3D(-0.07227404, 0, -0.5092886, 0, 0.56329435, 0, 0.96046746, 0, -0.03832336, -0.0797739, 0.79925036, 0.27422047)
+
+[node name="Level1" type="Node3D" parent="Levels" unique_id=237705544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.384, -0.786, 1.428)
+script = ExtResource("7_24o0o")
+texture_r = ExtResource("9_0hp1g")
+texture_g = ExtResource("10_kpsu7")
+texture_b = ExtResource("11_vaous")
+target_rot = Vector3(-4.2, 45.2, 0)
+spot_angle = 11.0
+
+[node name="Gray" type="Node3D" parent="Levels/Level1" unique_id=152992087]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Levels/Level1/Gray" unique_id=1940134445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28641343, 0.28967285, -0.39160156)
+mesh = SubResource("BoxMesh_b7n0c")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Levels/Level1/Gray" unique_id=1900737540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25827956, 0.3187256, -0.42407227)
+mesh = SubResource("BoxMesh_h3iry")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Levels/Level1/Gray" unique_id=1734238303]
+transform = Transform3D(1.2187812, 0.83448917, 0.00076278107, 0.024078282, -0.029412515, -1.4838088, -0.89371586, 1.1372203, -0.038936272, 0.70066774, 0.45749605, 0.4101727)
+mesh = SubResource("PlaneMesh_3jypw")
+
+[node name="Real" type="Node3D" parent="Levels/Level1" unique_id=1348728493]
+
+[node name="piano" parent="Levels/Level1/Real" unique_id=1650035622 instance=ExtResource("23_24o0o")]
+transform = Transform3D(-1.6828885e-08, 0, 0.385, 0, 0.385, 0, -0.385, 0, -1.6828885e-08, 0, 0, 0)
+
+[node name="Level2" type="Node3D" parent="Levels" unique_id=1079711574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2245045, 0, 0)
+script = ExtResource("7_24o0o")
+texture_r = ExtResource("16_e0x74")
+texture_g = ExtResource("17_8ljg1")
+texture_b = ExtResource("18_j3itv")
+target_rot = Vector3(-7.9, 3.4, 0)
+spot_angle = 13.0
+music = ExtResource("11_24o0o")
+
+[node name="Gray" type="MeshInstance3D" parent="Levels/Level2" unique_id=2001138185]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.010401487, -0.5696745, 0.18078613)
+mesh = SubResource("BoxMesh_imku0")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Levels/Level2/Gray" unique_id=567935821]
+transform = Transform3D(0.19707987, -1.2624321, 0.05529201, 0.046848744, -0.026383957, -2.5272837, 2.9339845, 0.08522035, 0.03664076, -0.57057214, -0.02494365, 0.015383005)
+mesh = SubResource("PlaneMesh_3jypw")
+
+[node name="Real" type="Node3D" parent="Levels/Level2" unique_id=1109920448]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Levels/Level2/Real" unique_id=603490879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.028381586, -0.87817776, -0.011289954)
+light_color = Color(0.97763175, 0.541747, 0.4103748, 1)
+light_energy = 2.257
+light_indirect_energy = 5.436
+light_volumetric_fog_energy = 0.0
+shadow_enabled = true
+omni_range = 8.877
+omni_attenuation = 3.502
+script = ExtResource("12_rl1jb")
+base_energy = 1.01
+flicker_amount = 0.295
+speed = 0.305
+
+[node name="FirePlace" parent="Levels/Level2/Real" unique_id=1224334902 instance=ExtResource("17_lsvv6")]
+transform = Transform3D(-5.0268095e-08, 0, -1.15, 0, 1.15, 0, 1.15, 0, -5.0268095e-08, -0.00046420097, -0.5003233, -0.086)
+
+[node name="sock" parent="Levels/Level2/Real" unique_id=1396638009 instance=ExtResource("19_edoog")]
+transform = Transform3D(0.009535432, 0.027896896, -0.18465921, -0.0012483039, 0.21309628, 0.024174137, 0.335422, 0, 0.005339488, -0.5813737, -0.105267674, 0.44574308)
+
+[node name="sock2" parent="Levels/Level2/Real" unique_id=1432938175 instance=ExtResource("19_edoog")]
+transform = Transform3D(-0.043877065, -0.017281234, 0.1841032, -0.009619735, 0.21418278, 0.014402568, -0.33253965, -0.0039157183, -0.024708195, -0.2507305, -0.105267674, 0.44574308)
+
+[node name="sock3" parent="Levels/Level2/Real" unique_id=887850641 instance=ExtResource("19_edoog")]
+transform = Transform3D(0.09769036, 0.017689018, -0.1775803, -0.009619735, 0.21418278, 0.014402569, 0.32088065, 0.0010356968, 0.05449512, 0.2786653, -0.105267674, 0.44574308)
+
+[node name="sock4" parent="Levels/Level2/Real" unique_id=1334720992 instance=ExtResource("19_edoog")]
+transform = Transform3D(-0.029119328, -0.017091043, 0.1850162, -0.009619736, 0.21418278, 0.014402569, -0.33415547, -0.004676573, -0.016537495, 0.63568497, -0.105267674, 0.44574308)
+
+[node name="Level3" type="Node3D" parent="Levels" unique_id=1425927512]
+script = ExtResource("7_24o0o")
+texture_r = ExtResource("22_28k2w")
+texture_g = ExtResource("23_d4vpw")
+texture_b = ExtResource("24_anhy5")
+target_rot = Vector3(1.5, 27.6, 0)
+spot_angle = 10.0
+music = ExtResource("28_navl6")
+
+[node name="Gray" type="MeshInstance3D" parent="Levels/Level3" unique_id=62129533]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.3481245, 0.2760021, -0.4260898)
+mesh = SubResource("BoxMesh_metjs")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Levels/Level3/Gray" unique_id=2108127940]
+transform = Transform3D(0.3164286, -1.1943635, 0.06280759, 0.05208591, -0.025022972, -2.816327, 3.2539723, 0.11654462, 0.03897303, -0.25451976, -0.12446892, 0.13393092)
+mesh = SubResource("PlaneMesh_3jypw")
+
+[node name="Real" type="Node3D" parent="Levels/Level3" unique_id=1726074498]
+
+[node name="window_light3" type="SpotLight3D" parent="Levels/Level3/Real" unique_id=530469688]
+transform = Transform3D(-0.9921146, 3.6959136e-09, -0.1253344, -0.074372955, 0.80491054, 0.58871704, 0.10088298, 0.59339625, -0.7985634, -0.21434975, 0.7624934, 0.06308794)
+light_color = Color(0.8124467, 0.65451795, 0.17983499, 1)
+light_indirect_energy = 15.047
+light_volumetric_fog_energy = 0.0
+light_projector = ExtResource("16_rl1jb")
+light_specular = 0.183
+shadow_enabled = true
+spot_range = 7.289
+spot_angle = 18.83
+spot_angle_attenuation = 0.59460396
+script = ExtResource("17_58eop")
+base_energy = 1.98
+flicker_amount = 3.085
+speed = 0.07
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Levels/Level3/Real" unique_id=46183025]
+transform = Transform3D(1.4, 0, 0, 0, -6.119594e-08, -1.4, 0, 1.4, -6.119594e-08, -0.33167326, 0.26592016, -0.47600138)
+mesh = SubResource("PlaneMesh_b7n0c")
+
+[node name="Window" parent="Levels/Level3/Real" unique_id=188206096 instance=ExtResource("20_lsvv6")]
+transform = Transform3D(0.013135727, 0, -0.99991375, 0, 1, 0, 0.99991375, 0, 0.013135727, -0.32192922, 0.29922247, -0.4480958)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Levels/Level3/Real/Window" unique_id=684127780]
+transform = Transform3D(0.013135727, 0.99991375, -4.370762e-08, 0, -4.371139e-08, -1, -0.99991375, 0.013135727, -5.7418087e-10, 0.013299853, -0.1669811, -0.019116819)
+light_color = Color(0.85827, 0.7151921, 0.53384364, 1)
+omni_range = 18.82
+omni_attenuation = 1.113
+script = ExtResource("12_rl1jb")
+base_energy = 1.04
+flicker_amount = 1.69
+speed = 0.005
+
+[node name="fabric" parent="Levels/Level3/Real" unique_id=525304003 instance=ExtResource("26_0hp1g")]
+transform = Transform3D(-0.01985038, 0, 0.45566374, 0, 0.50825596, 0, -0.93014354, 0, -0.009724397, 0.3945518, 0.12184501, -0.06527877)
+
+[node name="Level4" type="Node3D" parent="Levels" unique_id=605848806]
+script = ExtResource("7_24o0o")
+texture_r = ExtResource("28_jh8ph")
+texture_g = ExtResource("29_i8p8r")
+texture_b = ExtResource("30_ltyky")
+target_rot = Vector3(2.6, -22, 0)
+spot_angle = 10.0
+music = ExtResource("28_navl6")
+
+[node name="Gray" type="MeshInstance3D" parent="Levels/Level4" unique_id=624807647]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.7037854, 0.2760021, -0.4260898)
+mesh = SubResource("BoxMesh_metjs")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Levels/Level4/Gray" unique_id=617372015]
+transform = Transform3D(0.1037797, -2.9867165, 0.05758928, 0.04779443, -0.062316593, -2.6916125, 2.9981594, 0.10437623, 0.040914364, -0.26018006, -0.020381033, -0.118136406)
+mesh = SubResource("PlaneMesh_3jypw")
+
+[node name="Real" type="Node3D" parent="Levels/Level4" unique_id=1191240279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6276517, 0, 0)
+
+[node name="window_light2" type="SpotLight3D" parent="Levels/Level4/Real" unique_id=2043007851]
+transform = Transform3D(-0.9921146, 3.6959136e-09, -0.1253344, -0.074372955, 0.80491054, 0.58871704, 0.10088298, 0.59339625, -0.7985634, -0.7578702, 0.7624934, -0.08835411)
+light_color = Color(0.79607844, 0.5764706, 0, 1)
+light_indirect_energy = 15.047
+light_volumetric_fog_energy = 0.0
+light_projector = ExtResource("16_rl1jb")
+light_specular = 0.183
+shadow_enabled = true
+spot_range = 7.289
+spot_angle = 18.83
+spot_angle_attenuation = 0.59460396
+script = ExtResource("17_58eop")
+base_energy = 1.98
+flicker_amount = 3.085
+speed = 0.07
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Levels/Level4/Real" unique_id=1055047879]
+transform = Transform3D(1.4, 0, 0, 0, -6.119594e-08, -1.4, 0, 1.4, -6.119594e-08, 0.11296892, 0.301947, -0.47644672)
+mesh = SubResource("PlaneMesh_b7n0c")
+
+[node name="Window" parent="Levels/Level4/Real" unique_id=341450940 instance=ExtResource("20_lsvv6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.11477995, 0.28277576, -0.41321445)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Levels/Level4/Real/Window" unique_id=833725926]
+transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 0.029757261, -0.31848264, 0.17372274)
+light_color = Color(0.8160462, 0.67322844, 0.49093133, 1)
+light_energy = 0.84
+light_indirect_energy = 5.277
+omni_range = 9.358
+omni_shadow_mode = 0
+script = ExtResource("12_rl1jb")
+flicker_amount = 0.905
+speed = 0.005
+
+[node name="fabric" parent="Levels/Level4/Real/Window" unique_id=538424125 instance=ExtResource("26_0hp1g")]
+transform = Transform3D(0.93033963, 0, 0.0026547113, 0, 0.50825596, 0, -0.0054190946, 0, 0.45575982, -0.20692258, -0.132788, 0.40165138)
+
+[node name="Level5" type="Node3D" parent="Levels" unique_id=1341005773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5226042, 0.46227753, 1.2020755)
+script = ExtResource("7_24o0o")
+texture_r = ExtResource("34_xquve")
+texture_g = ExtResource("35_pam7q")
+texture_b = ExtResource("36_4dhj3")
+target_rot = Vector3(6.4, 46.1, 0)
+spot_angle = 7.0
+music = ExtResource("39_xquve")
+
+[node name="Gray" type="Node3D" parent="Levels/Level5" unique_id=1237481794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.08761966)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Levels/Level5/Gray" unique_id=1144586305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2322998, 0)
+mesh = SubResource("CylinderMesh_b7n0c")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Levels/Level5/Gray" unique_id=262834037]
+transform = Transform3D(0.6760838, 0.56048375, 0.00043952322, 0.013356735, -0.019754885, -0.8549874, -0.4957632, 0.7638129, -0.022435533, 0.3056879, 0.13601452, 0.28717458)
+mesh = SubResource("PlaneMesh_3jypw")
+
+[node name="Real" type="Node3D" parent="Levels/Level5" unique_id=491337652]
+
+[node name="lamp" parent="Levels/Level5/Real" unique_id=2109477418 instance=ExtResource("27_f528r")]
+transform = Transform3D(-8.671725e-09, 0, 0.19390695, 0, 0.17682958, 0, -0.19838592, 0, -8.475953e-09, 0, 0, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Levels/Level5/Real/lamp" unique_id=975693186]
+transform = Transform3D(1, 0, 2.8192344e-15, 0, 1, 0, -2.8192344e-15, 0, 1, 0, 1.1797845, 0)
+light_color = Color(0.90308404, 0.73365444, 0.5322218, 1)
+light_energy = 0.265
+light_indirect_energy = 1.09
+shadow_enabled = true
+omni_range = 2.795
+omni_attenuation = 3.295
+script = ExtResource("12_rl1jb")
+base_energy = 0.69
+flicker_amount = 0.135
+speed = 0.075
+
+[node name="Level6" type="Node3D" parent="Levels" unique_id=1005739291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.41, -0.57, 2.085)
+script = ExtResource("7_24o0o")
+texture_r = ExtResource("30_1ty6y")
+texture_g = ExtResource("31_twgqo")
+texture_b = ExtResource("32_3rbk4")
+target_rot = Vector3(-7.9, -45.6, 0)
+spot_angle = 11.0
+music = ExtResource("39_xquve")
+
+[node name="Gray" type="Node3D" parent="Levels/Level6" unique_id=604075399]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Levels/Level6/Gray" unique_id=460957060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04638672, -0.022369385, 0)
+mesh = SubResource("BoxMesh_ern7m")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Levels/Level6/Gray" unique_id=569877967]
+transform = Transform3D(0.8511361, -0.50489134, 0.022245342, 0.015668305, -0.02102572, -0.91780376, 0.49272025, 0.87282896, -0.009241246, -0.576107, 0.11970425, 0.62922406)
+mesh = SubResource("PlaneMesh_3jypw")
+
+[node name="Real" type="Node3D" parent="Levels/Level6" unique_id=1375170322]
+
+[node name="sofa" parent="Levels/Level6/Real" unique_id=577443440 instance=ExtResource("28_e0x74")]
+transform = Transform3D(-0.0008150953, 0, -0.5219992, 0, 0.795, 0, 0.4669993, 0, -0.00091109157, 0, 0, 0)
+
+[node name="Level7" type="Node3D" parent="Levels" unique_id=214510637]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1567726, -1.2153757, 2.5748854)
+script = ExtResource("7_24o0o")
+texture_r = ExtResource("42_idlc8")
+texture_g = ExtResource("43_tee0j")
+texture_b = ExtResource("44_rpwmr")
+target_rot = Vector3(-28.2, 1.7, 0)
+spot_angle = 13.0
+music = ExtResource("18_lsvv6")
+
+[node name="Gray" type="Node3D" parent="Levels/Level7" unique_id=1307127323]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Levels/Level7/Gray" unique_id=1785548594]
+transform = Transform3D(-1.6828885e-08, 0, 0.385, 0, 0.385, 0, -0.385, 0, -1.6828885e-08, 0.011467457, 0.03426087, 0.0028431416)
+mesh = SubResource("BoxMesh_3jypw")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Levels/Level7/Gray" unique_id=814252549]
+transform = Transform3D(-0.4737706, 0.23524861, 0.7581399, 0.25434792, 0.84245974, -0.038890906, -0.5105565, 0.20139618, -0.7228903, 0.28020382, 0.14598894, 0.42857885)
+mesh = SubResource("PlaneMesh_3jypw")
+
+[node name="Real" type="Node3D" parent="Levels/Level7" unique_id=74477946]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Levels/Level7/Real" unique_id=1381851756]
+transform = Transform3D(-1.6828885e-08, 0, 0.385, 0, 0.385, 0, -0.385, 0, -1.6828885e-08, 0, 0, 0)
+mesh = SubResource("PlaneMesh_h3iry")
+
+[node name="Level8" type="Node3D" parent="Levels" unique_id=309200198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.346, 0, 0.35)
+script = ExtResource("7_24o0o")
+texture_r = ExtResource("9_tw2p7")
+texture_g = ExtResource("10_edoog")
+texture_b = ExtResource("11_f528r")
+target_rot = Vector3(0.6, -31.4, 0)
+spot_angle = 15.0
+music = ExtResource("18_lsvv6")
+
+[node name="Gray" type="MeshInstance3D" parent="Levels/Level8" unique_id=1565813358]
+transform = Transform3D(0.9999999, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("CylinderMesh_3ckb6")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Levels/Level8/Gray" unique_id=636290669]
+transform = Transform3D(1.7375126, -0.77922463, 0.043937985, 0.030342083, -0.039708927, -1.9040939, 0.77987224, 1.737614, -0.023809686, -0.28470898, 0.043170888, 0.45391586)
+mesh = SubResource("PlaneMesh_3jypw")
+
+[node name="Real" type="Node3D" parent="Levels/Level8" unique_id=1193259637]
+transform = Transform3D(0.9999932, 0.003372187, -0.0014826149, -0.0033763081, 0.9999904, -0.0027892117, 0.001473206, 0.0027941929, 0.999995, 0, 0, 0)
+
+[node name="Xmas_tree" parent="Levels/Level8/Real" unique_id=702007945 instance=ExtResource("12_24o0o")]
+transform = Transform3D(0.61, 0, 0, 0, 0.61, 0, 0, 0, 0.61, 0, -0.3481505, 0)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Levels/Level8/Real" unique_id=1387982607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4737382, -0.33804592, 0.6110058)
+light_color = Color(0.5554358, 0.3765067, 0.18969062, 1)
+light_energy = 0.6
+light_indirect_energy = 1.195
+light_volumetric_fog_energy = 0.317
+distance_fade_enabled = true
+omni_range = 0.596
+omni_attenuation = 2.782
+script = ExtResource("12_rl1jb")
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="Levels/Level8/Real" unique_id=1945910261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34639883, -0.13469055, 0.8608022)
+light_color = Color(0.7860915, 0.07788084, 0.40681282, 1)
+light_energy = 0.155
+shadow_enabled = true
+omni_range = 0.517
+script = ExtResource("12_rl1jb")
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="Levels/Level8/Real" unique_id=1782192325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12589312, 0.2970618, 0.6986861)
+light_color = Color(0.4675793, 0.6789791, 0.917132, 1)
+light_energy = 0.16
+light_volumetric_fog_energy = 0.008
+distance_fade_enabled = true
+omni_range = 134.796
+omni_attenuation = 3.574
+script = ExtResource("12_rl1jb")
+
+[node name="gift" parent="Levels/Level8/Real" unique_id=149653878 instance=ExtResource("13_tw2p7")]
+transform = Transform3D(0.21042782, -0.00076476275, 0.071799025, 0.0005505287, 0.22650632, 0.0009773261, -0.057344284, -0.0006317785, 0.26347953, 0.1709466, -0.95999974, 1.0516455)
+
+[node name="gift2" parent="Levels/Level8/Real" unique_id=786651222 instance=ExtResource("13_tw2p7")]
+transform = Transform3D(-0.09362448, -0.00039796933, 0.106439054, -0.00055061, 0.11787027, 2.8764654e-05, -0.08407365, -0.00032876868, -0.11853077, -0.41874075, -1.1099886, 0.95282793)
+
+[node name="gift3" parent="Levels/Level8/Real" unique_id=993994314 instance=ExtResource("13_tw2p7")]
+transform = Transform3D(0.063644625, -0.0005353294, -0.17330483, 0.0005454068, 0.15855269, -0.0003255073, 0.1184988, -0.0004422408, 0.09308191, -0.7930083, -1.045442, 0.6696298)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1612469986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2574608, 1.2945225, 1.3741083)
+visible = false
+light_color = Color(0.5207343, 0.62547374, 0.85276985, 1)
+light_energy = 0.885
+light_indirect_energy = 10.347
+light_volumetric_fog_energy = 0.0
+shadow_enabled = true
+shadow_blur = 4.988
+distance_fade_enabled = true
+omni_range = 114.31
+omni_attenuation = 1.594
