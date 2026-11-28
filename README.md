@@ -8,6 +8,9 @@ Happy Holidays!
 
 ![screenshot](/Screenshots/Shift2.png)
 
+*Everything presented in the game was made during the jam after the theme was announced.*
+
+
 Game made for [GitHub Game Off 2026](https://itch.io/jam/game-off-2026), theme: **SHIFT**.
 
 **Play it here:** https://wonderstroph.itch.io/winter-holidays-shift-your-vision
