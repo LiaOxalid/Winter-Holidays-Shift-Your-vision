@@ -6,7 +6,7 @@ This is the first game I've ever finished and shared with anyone.
 
 Happy Holidays!
 
-[screenshot](/Screenshots/shift2.png)
+![screenshot](/Screenshots/shift2.png)
 
 Game made for [GitHub Game Off 2026](https://itch.io/jam/game-off-2026), theme: **SHIFT**.
 
